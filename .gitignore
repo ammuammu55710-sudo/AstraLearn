@@ -4,8 +4,17 @@ __pycache__/
 db.sqlite3
 media/
 static_root/
+static/staticfiles/
 .env
+.venv/
+env/
+venv/
+ENV/
 
 # OS
 .DS_Store
 Thumbs.db
+
+# Experiments/Tests
+test_*.py
+test_output.txt
